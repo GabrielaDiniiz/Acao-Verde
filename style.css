@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-image: url("./assets/baner.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 80vh;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+header h1 {
+  font-family: "Roboto", sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.6);
+  line-height: 1.2;
+}
+header p {
+  font-size: 1.5rem;
+  width: 50vw;
+  margin: 0 auto;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+header button {
+  background-color: #66BB6A;
+  color: white;
+  border: none;
+  padding: 18px 45px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+header .box-header {
+  background: rgba(0, 0, 0, 0.4);
+  height: inherit;
+  padding: 20px 40px 40px 40px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ align-items: center;
+ text-align: center;
+ box-sizing: border-box;
+}
+
+.cards {
+  background-color: #f1f8c9;
+  padding: 50px 20px;
+  text-align: center;
+ 
+  
+}
+.cards .card {
+  background-color: white;
+  width: 220px;
+  height: 328px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 10px;
+  vertical-align: top;
+  text-align: center;
+  
+}
+.cards .card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cards .card h2 {
+  font-size: 17px;
+  margin-top: 15px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  padding: 0 16px; 
+}
+
+.cards .card p {
+  font-size: 0.95rem;
+  padding-inline: 16px; 
+}
+
+.cards .card button {
+  background-color: #66BB6A;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer; 
+  margin-top: 20px;
+}
+
+.form-section {
+  background-color: #E8F5E9;
+  padding: 60px 20px;
+  text-align: center;
+}
+.form-section h2 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+.form-section p {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  font-size: 1rem;
+  color: #333; 
+}
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.form-section form input, .form-section form select {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  background-color: #fff;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s, transform 0.2s;
+
+  appearance: none;
+}
+.form-section form select {
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23999'%3E%3Cpath fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 1.2em;
+}
+
+.form-section form select {
+  color: #999;
+}
+.form-section form select:valid {
+  color: #333;
+}
+.form-section form select option {
+  color: #333;
+}
+
+.form-section form input::placeholder {
+  color: #999;
+}
+
+.form-section form input:focus, 
+.form-section form select:focus {
+  outline: none;
+  border-color: #66BB6A;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05), 0 0 12px rgba(102, 187, 106, 0.4);
+}
+
+.form-section form button {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 0; 
+  border-radius: 12px;
+  background-color: #66BB6A;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+
+  box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.1); 
+  
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+.form-section form button:hover {
+  background-color: rgb(84.3461538462, 179.1538461538, 88.8076923077);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(102, 187, 106, 0.5);
+}
+
+footer {
+  position: relative;
+  background-color: #66BB6A;
+  color: #fff;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 0.9rem;
+  overflow: hidden;
+}
+
+footer span {
+  position: relative;
+  z-index: 1;
+}
